@@ -111,7 +111,7 @@
       //          where it says 3.7 and 4.1).
       // `holds` keeps 50 kHz in hand for the agent's tuning rules (the DC spike
       // and a zero-IF tuner's mirror images): it reproduces the docs' own
-      // examples — Flood-Net's four channels take 1.44 MHz, and 18 Bateson's
+      // examples — Flood-Net's four channels take 1.44 MHz, and Test Bench's
       // 151.425–151.5375 and 151.95–152.4625 take 960 kHz each.
       windows: [
         { khz: 240, holds: 0.162, rel: 1, pi4: 0.06, basis: 'bench' },

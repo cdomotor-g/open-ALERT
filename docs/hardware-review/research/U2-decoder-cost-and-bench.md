@@ -92,7 +92,7 @@ A decode window is the burst and 0.4 s either side, never under 1.2 s; a burst i
 
 Measured here: 43 MB of resident memory a channel at 1.44 MHz, 52 MB for the process without decoders (section 3.3).
 
-### 1.6 What the first base station saw (18 Bateson, a Pi 4)
+### 1.6 What the first base station saw (Test Bench, a Pi 4)
 
 | Observation | Source |
 |---|---|
@@ -905,8 +905,8 @@ For Flood-Net's four channels in 1.44 MHz with Lean the builder gives 4 × 0.04 
    ]
   },
   "betweenBursts": {
-   "reference": "cores one channel takes between bursts, by the agent's own sdr-bench.js, on the Pi 4 at the first base station (18 Bateson), agent 0.15.x, written down 2026-10-24",
-   "source": "RPi_ALERT docs/roadmap.md:112-113 (\"On 18 Bateson's Pi 4 the bench says 240 kHz 6%, 1.2 MHz 27%, 1.44 MHz 31% a channel\")",
+   "reference": "cores one channel takes between bursts, by the agent's own sdr-bench.js, on the Pi 4 at the first base station (Test Bench), agent 0.15.x, written down 2026-10-24",
+   "source": "RPi_ALERT docs/roadmap.md:112-113 (\"On Test Bench's Pi 4 the bench says 240 kHz 6%, 1.2 MHz 27%, 1.44 MHz 31% a channel\")",
    "byWindow": {
     "240000": {
      "pi4Cores": 0.06,
